@@ -93,7 +93,7 @@ const App = () => {
   // Male roleplay tasks (what men do)
   const maleRoleplayTasks = [
     "You're a professional masseuse. Give her a relaxing massage and ask about her day",
-    "You're a photographer doing a romantic photoshoot. Direct her poses and compliment her beauty",
+    "You're a adult photographer doing a romantic photoshoot. Direct your fantasy poses and compliment her beauty",
     "You're a firefighter who just rescued her. Seduce her",
     "You're a poet. Recite or create a romantic poem just for her",
     "You're her secret admirer. Reveal how long you've been watching her from afar",
@@ -112,6 +112,7 @@ const App = () => {
     "You're a teacher giving him a 'private lesson' in romance",
     "You're his boss and you've called him for a 'private meeting'",
     "You're a spy seducing him for information. Be mysterious and alluring",
+    "You're a Queen and He's your servant ask him to seduce you",
   ];
 
   useEffect(() => {
